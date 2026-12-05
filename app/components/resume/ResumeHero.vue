@@ -116,7 +116,7 @@ onUnmounted(() => {
         </span>
         <span>
           <img 
-            :src="linkedin" 
+            :src="linkedinIcon" 
             alt="" 
             class="contact-icon"
           />
