@@ -125,7 +125,7 @@ onUnmounted(() => {
               target="_blank" 
               rel="noopener"
             >
-              LinkedIn_test
+              LinkedIn
             </a>
         </span>
       </div>
