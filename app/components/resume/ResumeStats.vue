@@ -23,7 +23,7 @@ const stats = ref<Stat[]>([
   },
   {
     label: '☕ Coffee cups onboarded',
-    target: 8007,
+    target: 8008,
     suffix: '+',
     display: '0'
   },
